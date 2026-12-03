@@ -29,7 +29,7 @@ export default function SeoContent() {
         <article>
           <h3>Shopify Development</h3>
           <p>
-            Custom Shopify themes with Liquid, e-commerce store setup, and storefront optimization for online businesses. Shopify Developer Kerala.
+            Custom Shopify themes with Liquid, e-commerce store setup, and storefront optimization for online businesses. Shopify Developer Japan.
           </p>
         </article>
       </section>
