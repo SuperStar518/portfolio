@@ -1,122 +1,207 @@
-# Matsuyama Kazuhiro — Portfolio Designer, Website Developer (Full Details)
+# Matsuyama Kazuhiro — Senior Software Engineer (Full Details)
 
-> Full machine-readable profile of Matsuyama Kazuhiro — a freelance portfolio designer, website developer, video editor, and photo editor from Japan.
+> Full machine-readable profile of Matsuyama Kazuhiro, a Japan-based Senior Software Engineer with more than 10 years of experience building web applications, e-commerce sites, and business systems with React, Shopify, EC-CUBE, and Laravel.
 
 ## Identity
 
 - Name: Matsuyama Kazuhiro
-- Age: 19
-- Location: Japan
-- Education: Currently studying Cybersecurity
 - Title: Senior Software Engineer
+- Location: Japan
+- Experience: 10+ years (since 2016)
 - Website: https://matsuyama-kazuhiro.vercel.app/
 - Email: cocomasubp@gmail.com
-- GitHub: https://github.com/Saarangggg
 
 ## Professional Summary
 
-Matsuyama Kazuhiro is a multi-disciplinary creative developer who combines web development, video editing, and visual design to create immersive digital experiences. With a focus on cinematic aesthetics, smooth animations, and storytelling through technology, he delivers premium digital products that feel alive and memorable. He is currently studying Cybersecurity, adding a strong technical security foundation to his creative work.
+Matsuyama Kazuhiro develops web applications end to end, from system design to UX design. His particular strength is improving system performance. In his work he cares most about software that runs stably even as the number of users grows and that is easy to modify later — products that both the people who use them and the teams who operate them can rely on.
+
+He builds mainly with React, Shopify, EC-CUBE, and Laravel, combining solid implementation skills with modern UI/UX design to create fast, easy-to-use web applications that are comfortable to use on both smartphones and PCs.
+
+## Background
+
+- As a Senior Software Engineer, he has spent more than 10 years designing, developing, and scaling software. Balancing technical skill with a product perspective, he aims to build systems of any size that run reliably, extend easily, and can be maintained for the long term.
+- Over the past decade he has worked on many production systems across industries including SaaS, e-commerce, fintech, healthcare, and enterprise systems, covering the full lifecycle: requirements definition, system design, development, release, and ongoing operation and maintenance.
+- As a full-stack engineer, he is especially strong in backend design, REST and GraphQL APIs, database design, cloud infrastructure, and modern frontends. Rather than piling up technical debt with quick fixes, he focuses on systems that are simple, well tested, secure, and resilient to change.
+- On every project he brings both engineering discipline and business understanding: translating complex requirements into practical technology, balancing performance, security, and usability, and maintaining code quality, clear documentation, and consistent architecture across teams and codebases.
+- He has extensive experience with cloud platforms, CI/CD pipelines, container technology, and DevOps, automating fast, safe, repeatable deployments so teams can ship features with confidence and minimal downtime.
+- He is strongly interested in software architecture, distributed systems, and AI-assisted development, and actively tries new tools, design patterns, and frameworks to adopt what genuinely helps in practice.
+- Beyond implementation, he has led teams as a tech lead, mentored engineers, run code reviews, and collaborated across departments, working closely with product managers, designers, and stakeholders to tie technical decisions to business goals and schedules.
 
 ## Core Philosophy
 
-"Development is not just about making something work — it's about creating a feeling through motion, atmosphere, detail, and the overall experience people get when they interact with it."
+"Good software is something users don't even notice — fast, stable, and intuitive. At the same time, it should be readable and easy to understand for the engineers who maintain it."
 
-## Detailed Services
+He values reliability, clarity, ownership, and continuous improvement, and aims to build software that delivers real business value, scales safely, and can be used for a long time.
 
-### 1. Creative Web Development
-- Custom portfolio websites with cinematic scroll experiences
-- Interactive landing pages with GSAP animations and Three.js 3D elements
-- Shopify e-commerce stores with custom Liquid themes
-- Full-stack web applications with Next.js, Node.js, and databases
-- WebGL-powered immersive experiences
-- Responsive, mobile-first design implementation
+## Services
 
-### 2. Motion Design & Video Editing
-- Cinematic trailers and promotional videos
-- Social media reels and short-form content
-- Motion graphics and animated titles
-- Color grading and visual effects
-- Brand video packages
+### 1. Website Production (ホームページ制作)
+- Websites that clearly communicate the appeal of companies, universities, and brands
+- Information architecture organized around what the client wants to convey
+- Designs that make use of photography and illustration
+- Responsive layouts that are easy to read on PC and smartphone
 
-### 3. UI/UX & Visual Design
-- Modern, minimal interface design in Figma
-- Brand identity and logo design
-- Poster and print design
-- Photo editing and retouching
-- Creative visual concepts and mood boards
+### 2. E-commerce Site Development (ECサイト制作)
+- Online stores that showcase products and lead customers smoothly to purchase
+- Product listing, product detail, and cart functionality
+- Designed for both customer usability and ease of day-to-day store operation
+- Shopify, EC-CUBE, and custom e-commerce development
 
-### 4. Mobile App Development
-- Cross-platform apps with Flutter/Dart
-- Job management applications
-- Billing and POS applications
-- Native mobile UI/UX implementation
+### 3. System Development (システム開発)
+- Web systems tailored to the business: reservations, rentals, membership management, points programs
+- End-to-end responsibility from design and development to post-launch maintenance and operation
+- Performance improvement and stable, scalable service operation
 
-## Complete Technical Stack
+## Technical Stack
 
 ### Frontend
-- React 19, Next.js (App Router)
-- JavaScript (ES2024+), TypeScript
-- GSAP (GreenSock Animation Platform)
-- Three.js, React Three Fiber, WebGL
-- Tailwind CSS 4, CSS3, HTML5
-- Framer Motion
+- React, Next.js
+- JavaScript, TypeScript
+- HTML5, CSS3, Tailwind CSS
 
 ### Backend
-- Node.js, Express.js
-- Python, PHP, Go, Rust
-- Java, C++, Swift, Kotlin
+- Node.js, Express
+- PHP, Laravel
+- Python, Java, C++, Kotlin
+- REST and GraphQL API design
 
-### Database & Infrastructure
-- PostgreSQL, MySQL, MongoDB, Redis
-- Supabase, Vercel, Netlify
-- Docker, Git
+### E-commerce
+- Shopify
+- EC-CUBE
 
-### Design & Creative
-- Figma, Adobe Photoshop, Adobe Illustrator
-- Adobe After Effects, Adobe Premiere Pro
-- DaVinci Resolve, CapCut
-- Adobe Lightroom
+### Mobile
+- Flutter
 
-### Security (Education)
-- Currently studying Cybersecurity at university level
-- Familiar with web application security, network security, secure coding practices
+### Database
+- SQL, MySQL, PostgreSQL, MongoDB
 
-## Portfolio Statistics
-- Websites completed: 6+
-- Videos edited: 75+
-- Photo edits & visual concepts: 500+
-- Years of freelance experience: 6+ (since 2020)
+### DevOps & Tools
+- Git, Docker, AWS, Vercel, Postman
+- CI/CD pipelines
 
 ## Work History
-1. **Freelance Developer** (2024 – Present): Building custom websites, web apps, and interactive digital experiences
-2. **Freelance Video Editor** (2022 – Present): Creating cinematic videos, reels, and motion graphics
-3. **Freelance Photo Editor & Graphic Designer** (2020 – Present): Designing visuals, branding, and creative concepts
+1. **Senior Software Engineer** (2024 – Present)
+2. **Full-Stack Developer** (2020 – 2024)
+3. **Frontend Developer** (2016 – 2020)
+
+## Projects
+
+### KARICO
+- Category: System development
+- Services: System Development, Maintenance & Operation
+- Client: KARICO
+- URL: https://www.karico.jp/
+- A rental service for travel gear such as suitcases, GoPro cameras, and Pocketalk translators. Includes a search feature that shows available items as soon as the user picks a category and rental period. Responsible for system development covering reservation, delivery, and return, and continues to handle maintenance and operation after launch.
+
+### Hadomu Food Service
+- Category: E-commerce site
+- Services: System Development, Maintenance & Operation
+- Client: Hadomu Food Service
+- URL: https://hadm.jp/
+- The official e-commerce site of a company that makes and sells jimami tofu, a traditional Okinawan dish. The wide range of products — room-temperature, chilled, and gift sets — can be compared and chosen from a single listing. Includes content such as breakfast serving ideas that convey the products' appeal. Responsible for system development including the cart, plus post-launch maintenance and operation.
+
+### The HUGE CLUB
+- Category: System development
+- Services: E-commerce Site Development
+- Client: HUGE
+- URL: https://thehugeclub.com/
+- An official membership reservation system for restaurants operated by HUGE Inc. Users can find a restaurant by area or brand and book directly, earning non-expiring points based on what they spend. Integrated with the official app so that sign-up, login, reservations, and points management all work smoothly.
+
+### Kanazawa University — Special Site for Prospective Students (金沢大学 受験生特設サイト)
+- Category: Website production
+- Services: Site Development
+- Client: Kanazawa University
+- URL: https://examination.w3.kanazawa-u.ac.jp/
+- A special site for students applying to Kanazawa University. Built around the concept "Meet here, create the future," it clearly presents the colleges and schools, the appeal of campus life, and admissions announcements. Friendly illustrations combined with photography help prospective students picture their studies and life at the university.
+
+### Kobe College
+- Category: Website production
+- Services: Site Development
+- Client: Kobe College
+- URL: https://e.kobe-c.ac.jp/
+- A special site showcasing the Department of English, Faculty of Letters, at Kobe College. Under the theme "My world, expanding and changing," it features student interviews and the department in numbers, such as study abroad and employment. Soft colors and generous white space let the department's atmosphere come through naturally.
+
+### perse Official Site (パース公式サイト)
+- Category: E-commerce site
+- Services: Site Development
+- Client: perse
+- URL: https://perseofficial.jp
+- The official site of the cosmetics brand perse. A layout with large visuals conveys the brand's world, and product pages for items like eyeshadow palettes and lip balms lead straight to purchase. Built with responsive design that is easy to view and use on both PC and smartphone.
+
+### Paperless Post
+- Category: E-commerce site
+- Services: Online Invitations, Gift
+- URL: https://www.paperlesspost.com/
+- A service for creating and sending invitations and greeting cards online. Categories organized by occasion — Christmas parties, birthdays, and more — offer a large range of templates that also work as gifts. RSVP management happens entirely on the web, making it a platform that supports the whole process of preparing for an event.
+
+### 1stDibs
+- Category: E-commerce site
+- Services: React, Marketplace
+- URL: https://www.1stdibs.com/
+- A luxury marketplace for antique furniture, vintage pieces, art, and jewelry. Shoppers can browse a huge catalog from dealers worldwide through categories and "Curated Just for You" recommendations. The frontend is built with React for smooth browsing from product listings to detail pages.
+
+### Dermame
+- Category: E-commerce site
+- Services: Shopify, Skincare EC
+- URL: https://dermame.com/
+- A UAE online beauty store for skincare, haircare, and beauty supplements. Built on Shopify, it presents sales, bestsellers, and products by brand in a clear layout, with intuitive category navigation and a cart for quick purchases.
+
+### Nice One
+- Category: E-commerce site
+- Services: Cosmetics EC, RTL Design
+- URL: https://niceonesa.com/
+- A cosmetics and beauty online store from Saudi Arabia. Supports right-to-left (RTL) Arabic layout and presents campaign banners and product cards showing discount rates and remaining time in a refined design. Shoppers can comfortably browse a wide range of categories including makeup, skincare, and fragrance.
+
+### DOONAILS
+- Category: E-commerce site
+- Services: Cosmetics EC
+- URL: https://www.doonails.com/
+- The official online shop of the German nail brand DOONAILS, selling soft-gel press-on nails, UV gel strips, and other products for salon-quality nails at home. A slider with large seasonal visuals and a bestseller section convey the brand's world.
+
+### Sneak in Peace
+- Category: E-commerce site
+- Services: Live Streaming, EC
+- URL: https://www.sneakinpeace.com/
+- A shop for sneakers and fashion items. The "Sneak TV" live stream runs across the whole page, and items featured during the stream can be viewed and bought on the spot — a live-commerce setup. Also shows the streaming schedule, making shopping both entertaining and easy.
+
+### SQM Nutrition
+- Category: Website production
+- Services: Product Site, Multi-region
+- URL: https://sqmnutrition.com/
+- A product site for SQM's plant nutrition (fertilizer) business. Brands such as Ultrasol, Qrop, and Speedfol and solutions by application method are organized so agricultural professionals can easily find the right product. Supports switching by country/region and a "Where to buy" guide.
 
 ## How to Hire Matsuyama Kazuhiro
-- Visit: https://matsuyama-kazuhiro.vercel.app//contact
+- Contact form: https://matsuyama-kazuhiro.vercel.app/contact (send by email or open a WhatsApp message)
 - Email: cocomasubp@gmail.com
 - Available for freelance projects worldwide
-- Responds within 24 hours
-- Specializes in premium, cinematic web experiences
+- Fill in your name, contact details, and project details, and he will get back to you.
 
 ## Frequently Asked Questions
 
-**Q: What services does Matsuyama Kazuhiro offer?**
-A: Web development (React, Next.js, Shopify, Flutter), video editing (After Effects, Premiere Pro, DaVinci Resolve), photo editing (Photoshop, Lightroom), UI/UX design (Figma, Illustrator), and motion graphics.
+**Q: What does Matsuyama Kazuhiro do?**
+A: He is a Senior Software Engineer who develops web applications end to end — system design, development, UX design, and post-launch operation — with particular strength in system performance improvement.
 
-**Q: Is Matsuyama Kazuhiro available for remote work?**
-A: Yes. Matsuyama Kazuhiro is fully remote and works with clients worldwide.
+**Q: What services does he offer?**
+A: Website production for companies, universities, and brands; e-commerce site development with Shopify, EC-CUBE, and custom stacks; and custom web system development such as reservation, rental, membership, and points systems, including maintenance and operation.
 
-**Q: What is Matsuyama Kazuhiro's educational background?**
-A: Matsuyama Kazuhiro is currently studying Cybersecurity. He has been a self-taught creative developer since 2020.
+**Q: What technologies does he work with?**
+A: Mainly React, Shopify, EC-CUBE, and Laravel. He also uses Next.js, TypeScript, Node.js, Express, PHP, Python, Java, Kotlin, Flutter, MySQL, PostgreSQL, MongoDB, Docker, AWS, and Vercel.
 
-**Q: How long do projects take?**
-A: Portfolio websites: 1–2 weeks. Full-stack apps: 3–6 weeks. Video editing: 3–7 days.
+**Q: How much experience does he have?**
+A: More than 10 years across SaaS, e-commerce, fintech, healthcare, and enterprise systems: Frontend Developer (2016 – 2020), Full-Stack Developer (2020 – 2024), and Senior Software Engineer (2024 – present).
+
+**Q: What kinds of projects has he worked on?**
+A: Rental and reservation systems (KARICO), membership and points systems (The HUGE CLUB), e-commerce sites (Hadomu Food Service, perse), and university special sites (Kanazawa University, Kobe College), among others.
+
+**Q: Where is Matsuyama Kazuhiro based?**
+A: Japan. He is available for projects worldwide.
+
+**Q: How do I contact him?**
+A: Use the contact form at https://matsuyama-kazuhiro.vercel.app/contact or email cocomasubp@gmail.com.
 
 ## Site Structure
-- `/` — Home page with cinematic hero, about section, work showcase, and contact
-- `/projects` — Detailed case studies and client project breakdowns
-- `/work` — Interactive WebGL gallery of all portfolio work
-- `/about` — Full bio, skills, tools, and experience
-- `/contact` — Contact form and inquiry submission
-- `/project/{id}` — Individual project case study pages
+- `/` — Home: hero introduction, about section, works grouped by service (website production, e-commerce sites, system development), and contact form
+- `/projects` — Gallery of all projects
+- `/project/{id}` — Individual project pages with description, services, client, gallery, and live site link
+- `/about` — Full bio, tech stack, and experience
+- `/contact` — Contact form (email or WhatsApp)
