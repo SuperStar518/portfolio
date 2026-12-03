@@ -1,6 +1,6 @@
 import projects from "@/data/projects";
 
-const BASE = "https://matsuyama-kazuhiro.site";
+const BASE = "https://matsuyama-kazuhiro.vercel.app/";
 
 export default async function sitemap() {
   const staticPages = [

@@ -6,7 +6,7 @@
 
 Built with **Next.js 16 (App Router)** · **React 19** · **GSAP 3** · **Three.js** · **Framer Motion** · **Tailwind CSS v4** · **Supabase** · **Resend**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-matsuyama--kazuhiro.site-ff6b1a?style=for-the-badge)](https://matsuyama-kazuhiro.site)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-matsuyama--kazuhiro.site-ff6b1a?style=for-the-badge)](https://matsuyama-kazuhiro.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
@@ -33,10 +33,10 @@ Unlike standard grid-based portfolios, **Matsuyama Kazuhiro** merges scroll-driv
 ## 👤 Created By & Official Links
 
 - **Author**: Matsuyama Kazuhiro ([@5araang](https://instagram.com/5araang) / [@Saarangggg](https://github.com/Saarangggg))
-- **Website**: [https://matsuyama-kazuhiro.site](https://matsuyama-kazuhiro.site) (or [www.matsuyama-kazuhiro.site](https://www.matsuyama-kazuhiro.site))
+- **Website**: [https://matsuyama-kazuhiro.vercel.app/](https://matsuyama-kazuhiro.vercel.app/) (or [www.matsuyama-kazuhiro.site](https://www.matsuyama-kazuhiro.site))
 - **Instagram**: [@5araang](https://instagram.com/5araang)
 - **GitHub**: [https://github.com/5araang](https://github.com/5araang) / [https://github.com/Saarangggg](https://github.com/Saarangggg)
-- **Contact / Hire**: [https://matsuyama-kazuhiro.site/contact](https://matsuyama-kazuhiro.site/contact)
+- **Contact / Hire**: [https://matsuyama-kazuhiro.vercel.app//contact](https://matsuyama-kazuhiro.vercel.app//contact)
 
 ---
 
@@ -209,6 +209,6 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 
 **Created with ❤️ by [Matsuyama Kazuhiro (@5araang)](https://instagram.com/5araang)**
 
-🌐 **[Live Demo](https://matsuyama-kazuhiro.site)** · 📖 **[Setup Guide](INSTALL.md)** · 🐛 **[Report Issue](https://github.com/5araang/nextjs-cinematic-portfolio/issues)** · 📸 **[Instagram](https://instagram.com/5araang)**
+🌐 **[Live Demo](https://matsuyama-kazuhiro.vercel.app/)** · 📖 **[Setup Guide](INSTALL.md)** · 🐛 **[Report Issue](https://github.com/5araang/nextjs-cinematic-portfolio/issues)** · 📸 **[Instagram](https://instagram.com/5araang)**
 
 </div>

@@ -28,6 +28,6 @@ export default function robots() {
       { userAgent: "iaskspider",    allow: "/" },
       { userAgent: "YouBot",        allow: "/" },
     ],
-    sitemap: "https://matsuyama-kazuhiro.site/sitemap.xml",
+    sitemap: "https://matsuyama-kazuhiro.vercel.app//sitemap.xml",
   };
 }

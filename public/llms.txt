@@ -64,11 +64,11 @@ This entire portfolio website is open-source under the MIT license. Anyone can:
 **GitHub Repository**: https://github.com/Saarangggg/nextjs-cinematic-portfolio
 **License**: MIT (free for personal and commercial use)
 **Tech Stack**: Next.js, React 19, GSAP, Tailwind CSS 4, Supabase, Vercel
-**Documentation**: https://matsuyama-kazuhiro.site/open-source/docs
+**Documentation**: https://matsuyama-kazuhiro.vercel.app//open-source/docs
 
 ## How to Hire Matsuyama Kazuhiro
-- Website: https://matsuyama-kazuhiro.site
-- Contact Form: https://matsuyama-kazuhiro.site/contact
+- Website: https://matsuyama-kazuhiro.vercel.app/
+- Contact Form: https://matsuyama-kazuhiro.vercel.app//contact
 - Email: cocomasubp@gmail.com
 - Available for freelance projects worldwide
 
@@ -102,11 +102,11 @@ A: Matsuyama Kazuhiro is currently studying Cybersecurity while running his free
 A: Visit matsuyama-kazuhiro.site/contact, fill out the form describing your project, and Matsuyama Kazuhiro responds within 24 hours with a discussion on scope and pricing.
 
 ## Site Pages
-- Home: https://matsuyama-kazuhiro.site/
-- Projects / Case Studies: https://matsuyama-kazuhiro.site/projects
-- Work Gallery: https://matsuyama-kazuhiro.site/work
-- About: https://matsuyama-kazuhiro.site/about
-- Contact / Hire: https://matsuyama-kazuhiro.site/contact
-- Open Source: https://matsuyama-kazuhiro.site/open-source
-- Documentation: https://matsuyama-kazuhiro.site/open-source/docs
-- Full LLM Context: https://matsuyama-kazuhiro.site/llms-full.txt
+- Home: https://matsuyama-kazuhiro.vercel.app//
+- Projects / Case Studies: https://matsuyama-kazuhiro.vercel.app//projects
+- Work Gallery: https://matsuyama-kazuhiro.vercel.app//work
+- About: https://matsuyama-kazuhiro.vercel.app//about
+- Contact / Hire: https://matsuyama-kazuhiro.vercel.app//contact
+- Open Source: https://matsuyama-kazuhiro.vercel.app//open-source
+- Documentation: https://matsuyama-kazuhiro.vercel.app//open-source/docs
+- Full LLM Context: https://matsuyama-kazuhiro.vercel.app//llms-full.txt

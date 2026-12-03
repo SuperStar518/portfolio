@@ -9,7 +9,7 @@
 - Location: India
 - Education: Currently studying Cybersecurity
 - Title: Senior Software Engineer
-- Website: https://matsuyama-kazuhiro.site
+- Website: https://matsuyama-kazuhiro.vercel.app/
 - Email: cocomasubp@gmail.com
 - GitHub: https://github.com/Saarangggg
 
@@ -93,7 +93,7 @@ Matsuyama Kazuhiro is a multi-disciplinary creative developer who combines web d
 3. **Freelance Photo Editor & Graphic Designer** (2020 – Present): Designing visuals, branding, and creative concepts
 
 ## How to Hire Matsuyama Kazuhiro
-- Visit: https://matsuyama-kazuhiro.site/contact
+- Visit: https://matsuyama-kazuhiro.vercel.app//contact
 - Email: cocomasubp@gmail.com
 - Available for freelance projects worldwide
 - Responds within 24 hours

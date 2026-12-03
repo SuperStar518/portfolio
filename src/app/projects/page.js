@@ -7,7 +7,7 @@ export const metadata = {
   title:       "Projects — Software Engineer",
   description: "Explore detailed case studies of Matsuyama Kazuhiro's projects",
   keywords:    ["software engineer", "fullstack developer", "DevOps", "CICD", "Matsuyama Kazuhiro about"],
-  alternates:  { canonical: "https://matsuyama-kazuhiro.site/projects" },
+  alternates:  { canonical: "https://matsuyama-kazuhiro.vercel.app//projects" },
   openGraph: {
     title: "Projects — Software Engineer",
     description: "React、Shopify、EC-CUBE、Laravelを使って開発しています。確かな実装力とモダンなUI/UXデザインを組み合わせて、スマホでもPCでも快適に使える、使いやすくて動作の速いWebアプリケーションをつくっています。",

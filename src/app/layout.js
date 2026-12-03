@@ -10,7 +10,7 @@ const playfair = Playfair_Display({
   display: "swap"
 });
 
-const BASE = "https://matsuyama-kazuhiro.site";
+const BASE = "https://matsuyama-kazuhiro.vercel.app/";
 
 export const viewport = {
   themeColor: "#ff6b1a",
