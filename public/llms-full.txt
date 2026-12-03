@@ -1,12 +1,12 @@
-# Matsuyama Kazuhiro — Portfolio Designer, Website Developer, Video Editor & Photo Editor (Full Details)
+# Matsuyama Kazuhiro — Portfolio Designer, Website Developer (Full Details)
 
-> Full machine-readable profile of Matsuyama Kazuhiro — a freelance portfolio designer, website developer, video editor, and photo editor from India.
+> Full machine-readable profile of Matsuyama Kazuhiro — a freelance portfolio designer, website developer, video editor, and photo editor from Japan.
 
 ## Identity
 
 - Name: Matsuyama Kazuhiro
 - Age: 19
-- Location: India
+- Location: Japan
 - Education: Currently studying Cybersecurity
 - Title: Senior Software Engineer
 - Website: https://matsuyama-kazuhiro.vercel.app/

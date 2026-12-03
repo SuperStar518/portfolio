@@ -78,56 +78,6 @@
       <keyword>Startup App Developer</keyword>
       <keyword>Custom App Solutions</keyword>
 
-      <!-- Graphic Design Keywords -->
-      <keyword>Graphic Designer</keyword>
-      <keyword>Brand Designer</keyword>
-      <keyword>Visual Designer</keyword>
-      <keyword>Creative Designer</keyword>
-      <keyword>Logo Designer</keyword>
-      <keyword>Poster Designer</keyword>
-      <keyword>Social Media Designer</keyword>
-      <keyword>Branding Expert</keyword>
-      <keyword>Typography Designer</keyword>
-      <keyword>Motion Graphic Designer</keyword>
-      <keyword>Adobe Creative Designer</keyword>
-      <keyword>Visual Identity Designer</keyword>
-      <keyword>Premium Brand Design</keyword>
-      <keyword>Minimal Design Expert</keyword>
-      <keyword>Luxury Brand Designer</keyword>
-
-      <!-- Video Editing Keywords -->
-      <keyword>Video Editor</keyword>
-      <keyword>Cinematic Video Editor</keyword>
-      <keyword>Professional Video Editor</keyword>
-      <keyword>Reels Editor</keyword>
-      <keyword>YouTube Video Editor</keyword>
-      <keyword>Short Film Editor</keyword>
-      <keyword>Trailer Editor</keyword>
-      <keyword>Motion Graphics Editor</keyword>
-      <keyword>Color Grading Expert</keyword>
-      <keyword>Commercial Video Editor</keyword>
-      <keyword>Creative Storytelling Editor</keyword>
-      <keyword>Music Sync Editor</keyword>
-      <keyword>Viral Reels Editor</keyword>
-      <keyword>Premiere Pro Editor</keyword>
-      <keyword>After Effects Editor</keyword>
-
-      <!-- Photoshop / Photo Editing Keywords -->
-      <keyword>Photoshop Expert</keyword>
-      <keyword>Photo Editor</keyword>
-      <keyword>Professional Retoucher</keyword>
-      <keyword>Image Manipulation Artist</keyword>
-      <keyword>Creative Photo Editing</keyword>
-      <keyword>High End Retouching</keyword>
-      <keyword>Poster Manipulation Designer</keyword>
-      <keyword>Thumbnail Designer</keyword>
-      <keyword>YouTube Thumbnail Expert</keyword>
-      <keyword>AI Photo Enhancement</keyword>
-      <keyword>Product Retouching</keyword>
-      <keyword>Fashion Photo Editor</keyword>
-      <keyword>Lightroom Editor</keyword>
-      <keyword>Digital Artist</keyword>
-
       <!-- AI + Modern Tech Keywords -->
       <keyword>AI Website Developer</keyword>
       <keyword>AI Integrated Websites</keyword>
@@ -138,22 +88,16 @@
       <keyword>AI Enhanced Editing</keyword>
       <keyword>Modern Digital Creator</keyword>
       <keyword>Creative Technologist</keyword>
-      <keyword>Design Engineer</keyword>
 
       <!-- GEO + Local SEO Keywords -->
       <keyword>Website Developer in Kerala</keyword>
       <keyword>Web Designer in Calicut</keyword>
       <keyword>Shopify Developer Kerala</keyword>
-      <keyword>Graphic Designer India</keyword>
       <keyword>Freelance Web Developer Kerala</keyword>
-      <keyword>Next.js Developer India</keyword>
-      <keyword>Video Editor Kerala</keyword>
+      <keyword>Next.js Developer</keyword>
       <keyword>Creative Agency Calicut</keyword>
-      <keyword>UI/UX Designer Kerala</keyword>
 
       <!-- Extra High Ranking Tags -->
-      <keyword>UI Designer</keyword>
-      <keyword>UX Designer</keyword>
       <keyword>Digital Creator</keyword>
       <keyword>Creative Developer</keyword>
       <keyword>Motion Designer</keyword>
@@ -161,11 +105,8 @@
       <keyword>Brand Identity</keyword>
       <keyword>Web Animation</keyword>
       <keyword>Interactive Experiences</keyword>
-      <keyword>Premium Creative Studio</keyword>
-      <keyword>Visual Storytelling</keyword>
       <keyword>Creative Portfolio</keyword>
       <keyword>Fashion Brand Designer</keyword>
-      <keyword>Cinematic Editing</keyword>
       <keyword>Modern Web Experiences</keyword>
     </keywords>
     
@@ -176,8 +117,6 @@
       <phrase>Premium branding and visual storytelling.</phrase>
       <phrase>Fast, SEO optimized responsive websites.</phrase>
       <phrase>Creative developer for fashion and luxury brands.</phrase>
-      <phrase>Professional video editing and motion graphics.</phrase>
-      <phrase>Modern portfolio and business website solutions.</phrase>
     </aeo-phrases>
   </metadata>
 </urlset>

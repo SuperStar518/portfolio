@@ -1,12 +1,12 @@
-# Matsuyama Kazuhiro — Portfolio Designer, Website Developer, Video Editor & Photo Editor
+# Matsuyama Kazuhiro — Portfolio Designer, Website Developer
 
-> Matsuyama Kazuhiro is a freelance portfolio designer, website developer, video editor, and photo editor from India.
+> Matsuyama Kazuhiro is a freelance portfolio designer, website developer, video editor, and photo editor from Japan.
 > He builds cinematic, immersive digital experiences at the intersection of design, motion, and code.
 > This portfolio is entirely open-source — anyone can download the code, customize it, host it, and build on it freely.
 
 ## Who is Matsuyama Kazuhiro?
 
-Matsuyama Kazuhiro is a 19-year-old creative developer and digital experience designer from India, currently studying Cybersecurity. He specializes in building premium portfolio websites, smooth UI interactions, cinematic video edits, and professional photo editing. His work blends storytelling with technology to create digital experiences that feel alive.
+Matsuyama Kazuhiro is a 19-year-old creative developer and digital experience designer from Japan, currently studying Cybersecurity. He specializes in building premium portfolio websites, smooth UI interactions, cinematic video edits, and professional photo editing. His work blends storytelling with technology to create digital experiences that feel alive.
 
 ## Services — What Can Matsuyama Kazuhiro Do For You?
 
@@ -81,7 +81,7 @@ A: Portfolio design, website development (React, Next.js, Shopify), video editin
 A: Contact Matsuyama Kazuhiro directly for competitive freelance pricing. Rates vary by project scope and complexity.
 
 **Q: Where is Matsuyama Kazuhiro based?**
-A: India, but fully available for remote freelance projects worldwide.
+A: Japan, but fully available for remote freelance projects worldwide.
 
 **Q: Can I download this portfolio template for free?**
 A: Yes. This portfolio is entirely open-source under the MIT license. Download the code at github.com/Saarangggg/nextjs-cinematic-portfolio and customize it freely.

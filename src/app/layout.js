@@ -24,12 +24,10 @@ export const metadata = {
     template: "%s — Matsuyama Kazuhiro | Next.js Developer & Shopify Expert",
   },
   description:
-    "Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences.",
+    "Creative developer and designer specializing in Next.js websites, Shopify stores",
   keywords: [
     "Next.js Developer", "Creative Web Developer", "Shopify Expert", 
-    "Video Editor", "Graphic Designer", "UI/UX Designer", 
-    "Cinematic Portfolio", "GSAP Animation", "React Developer",
-    "Modern Web Design", "Portfolio Template", "Freelance Developer India"
+    "React Developer", "Software Engineer"
   ],
   authors: [{ name: "Matsuyama Kazuhiro", url: BASE }],
   creator: "Matsuyama Kazuhiro",
@@ -41,7 +39,7 @@ export const metadata = {
     url: BASE,
     siteName: "Matsuyama Kazuhiro — Seniro Software Engineer",
     title: "Matsuyama Kazuhiro — Seniro Software Engineer",
-    description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences.",
+    description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding.",
     images: [{
       url: "/og-image.png",
       width: 1200,
@@ -53,7 +51,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Matsuyama Kazuhiro — Seniro Software Engineer",
-    description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences.",
+    description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding.",
     images: ["/og-image.png"],
     creator: "Matsuyama Kazuhiro",
   },
@@ -98,27 +96,15 @@ const jsonLd = {
       "knowsAbout": [
         "Next.js", "React", "GSAP", "Three.js", "WebGL", "Tailwind CSS",
         "JavaScript", "TypeScript", "Node.js", "Flutter", "Shopify",
-        "Video Editing", "Motion Graphics", "UI/UX Design", "Figma",
-        "After Effects", "Premiere Pro", "DaVinci Resolve",
-        "Photoshop", "Illustrator", "Python", "MongoDB", "PostgreSQL"
+        "Illustrator", "Python", "MongoDB", "PostgreSQL"
       ],
       "hasOccupation": [
         {
           "@type": "Occupation",
           "name": "Freelance Web Developer",
-          "occupationLocation": { "@type": "Country", "name": "India" },
+          "occupationLocation": { "@type": "Country", "name": "Japan" },
           "skills": "React, Next.js, GSAP, Three.js, WebGL, Shopify, Flutter"
         },
-        {
-          "@type": "Occupation",
-          "name": "Freelance Video Editor",
-          "skills": "After Effects, Premiere Pro, DaVinci Resolve, Motion Graphics"
-        },
-        {
-          "@type": "Occupation",
-          "name": "Freelance Graphic Designer",
-          "skills": "Figma, Photoshop, Illustrator, Lightroom"
-        }
       ],
       "makesOffer": [
         {
@@ -127,22 +113,6 @@ const jsonLd = {
             "@type": "Service",
             "name": "Creative Web Development",
             "description": "Cinematic portfolio websites, interactive landing pages, and immersive digital experiences with GSAP, Three.js, and Next.js"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Video Editing & Motion Design",
-            "description": "Cinematic trailers, social media reels, motion graphics using After Effects, Premiere Pro, DaVinci Resolve"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "UI/UX & Visual Design",
-            "description": "Modern interface design, brand identity, posters, and visual concepts in Figma, Photoshop, Illustrator"
           }
         },
         {
@@ -173,7 +143,7 @@ const jsonLd = {
       "telephone": "+91-0000000000",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "India",
+        "addressLocality": "Japan",
         "addressCountry": "IN"
       },
       "priceRange": "$$",
@@ -218,18 +188,6 @@ const jsonLd = {
           "name": "Creative Web Development",
           "description": "Crafting immersive websites with smooth interactions, cinematic layouts, and visually rich animations using React, Next.js, GSAP",
         },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Motion & Video Editing",
-          "description": "Creating trailers, reels, motion graphics, and cinematic edits using After Effects, Premiere Pro, and DaVinci Resolve",
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "UI/Visual Design",
-          "description": "Designing modern interfaces, branding, posters with focus on minimal aesthetics and strong visual identity",
-        },
       ],
     },
     {
@@ -240,7 +198,7 @@ const jsonLd = {
           "name": "What services does Matsuyama Kazuhiro offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Matsuyama Kazuhiro offers creative web development (React, Next.js, GSAP, Three.js), video editing and motion design (After Effects, Premiere Pro, DaVinci Resolve), UI/UX design (Figma, Photoshop), Shopify development, and Flutter mobile app development."
+            "text": "Matsuyama Kazuhiro offers creative web development (React, Next.js, GSAP, Three.js), Shopify development, and Flutter mobile app development."
           }
         },
         {
@@ -264,7 +222,7 @@ const jsonLd = {
           "name": "Where is Matsuyama Kazuhiro based and does he work remotely?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Matsuyama Kazuhiro is based in India and is fully available for remote freelance projects worldwide. He has worked with clients across different countries and time zones."
+            "text": "Matsuyama Kazuhiro is based in Japan and is fully available for remote freelance projects worldwide. He has worked with clients across different countries and time zones."
           }
         },
         {
@@ -272,7 +230,7 @@ const jsonLd = {
           "name": "How long does a typical project take with Matsuyama Kazuhiro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Project timelines depend on scope. A simple portfolio website typically takes 1–2 weeks. A full-stack web application or complex interactive site can take 3–6 weeks. Video editing projects are usually delivered within 3–7 days. Contact Matsuyama Kazuhiro at matsuyama-kazuhiro.site/contact for a specific estimate."
+            "text": "Project timelines depend on scope. A simple portfolio website typically takes 1–2 weeks. A full-stack web application or complex interactive site can take 3–6 weeks."
           }
         },
         {
@@ -280,23 +238,16 @@ const jsonLd = {
           "name": "What makes Matsuyama Kazuhiro different from other freelance developers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Matsuyama Kazuhiro combines three disciplines — web development, video editing, and visual design — in one person. He specializes in cinematic, immersive experiences with GSAP animations, Three.js 3D, and WebGL. His work focuses on feeling as much as function, creating digital experiences that are premium, smooth, and memorable."
+            "text": "Matsuyama Kazuhiro combines three disciplines — web development. He specializes in cinematic, immersive experiences with GSAP animations, Three.js 3D, and WebGL. His work focuses on feeling as much as function, creating digital experiences that are premium, smooth, and memorable."
           }
         },
-        {
-          "@type": "Question",
-          "name": "What is Matsuyama Kazuhiro's background and education?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Matsuyama Kazuhiro is a 19-year-old from India currently studying Cybersecurity. He has been freelancing since 2020 — starting with photo editing and graphic design, expanding into video editing in 2022, and full-stack web development in 2024. He has 6+ years of creative freelance experience."
-          }
-        }
+       
       ]
     },
     {
       "@type": "HowTo",
       "name": "How to Hire Matsuyama Kazuhiro as a Freelance Developer or Editor",
-      "description": "Steps to hire Matsuyama Kazuhiro for freelance web development, video editing, or design work",
+      "description": "Steps to hire Matsuyama Kazuhiro for freelance web development",
       "totalTime": "PT5M",
       "step": [
         {
@@ -331,10 +282,10 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${BASE}/#webpage`,
       "url": BASE,
-      "name": "Matsuyama Kazuhiro — Portfolio Designer, Website Developer, Video Editor & Photo Editor",
+      "name": "Matsuyama Kazuhiro — Portfolio Designer, Website Developer",
       "isPartOf": { "@id": `${BASE}/#website` },
       "about": { "@id": `${BASE}/#person` },
-      "description": "Portfolio of Matsuyama Kazuhiro — a freelance portfolio designer, website developer, video editor, and photo editor from India building cinematic digital experiences.",
+      "description": "Portfolio of Matsuyama Kazuhiro — a freelance portfolio designer, website developer.",
       "inLanguage": "ja-JP",
       "speakable": {
         "@type": "SpeakableSpecification",

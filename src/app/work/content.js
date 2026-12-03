@@ -19,14 +19,14 @@ export const FALLBACK_PROJECTS = [
     link: null,
     review: null,
   },
-  {
-    id: "f2",
-    num: "02",
-    category: "Film & Motion",
-    title: "Motion & Video Editor",
+   {
+    id: "f1",
+    num: "01",
+    category: "Software Engineer",
+    title: "Creative Developer",
     description:
-      "Editing cinematic short films, reels, and brand videos with precision color grading, sound design, and visual storytelling.",
-    tech: "DaVinci Resolve · After Effects · Premiere Pro",
+      "Crafting immersive websites and digital experiences with smooth interactions, cinematic layouts, and visually rich animations.",
+    tech: "React · Next.js · Node",
     link: null,
     review: null,
   },
