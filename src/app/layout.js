@@ -20,7 +20,7 @@ export const metadata = {
   metadataBase: new URL(BASE),
 
   title: {
-    default: "Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor",
+    default: "Matsuyama Kazuhiro — Seniro Software Engineer",
     template: "%s — Matsuyama Kazuhiro | Next.js Developer & Shopify Expert",
   },
   description:
@@ -39,20 +39,20 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: BASE,
-    siteName: "Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor",
-    title: "Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor",
+    siteName: "Matsuyama Kazuhiro — Seniro Software Engineer",
+    title: "Matsuyama Kazuhiro — Seniro Software Engineer",
     description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences.",
     images: [{
       url: "/og-image.png",
       width: 1200,
       height: 630,
-      alt: "Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor",
+      alt: "Matsuyama Kazuhiro — Seniro Software Engineer",
     }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor",
+    title: "Matsuyama Kazuhiro — Seniro Software Engineer",
     description: "Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences.",
     images: ["/og-image.png"],
     creator: "Matsuyama Kazuhiro",

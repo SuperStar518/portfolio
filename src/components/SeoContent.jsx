@@ -14,7 +14,7 @@ export default function SeoContent() {
       itemType="https://schema.org/Person"
     >
       {/* Force rebuild */}
-      <h1 itemProp="name">Matsuyama Kazuhiro — Next.js Developer, Shopify Expert, Graphic Designer & Video Editor</h1>
+      <h1 itemProp="name">Matsuyama Kazuhiro — Seniro Software Engineer</h1>
       
       <p itemProp="description">
         Creative developer and designer specializing in Next.js websites, Shopify stores, branding, cinematic video editing, motion graphics, and premium digital experiences. 
