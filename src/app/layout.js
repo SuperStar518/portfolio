@@ -96,7 +96,7 @@ const jsonLd = {
       "knowsAbout": [
         "Next.js", "React", "GSAP", "Three.js", "WebGL", "Tailwind CSS",
         "JavaScript", "TypeScript", "Node.js", "Flutter", "Shopify",
-        "Illustrator", "Python", "MongoDB", "PostgreSQL"
+        "Laravel", "EC-CUBE", "Python", "MongoDB", "PostgreSQL"
       ],
       "hasOccupation": [
         {
@@ -214,7 +214,7 @@ const jsonLd = {
           "name": "What technologies does Matsuyama Kazuhiro work with?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Matsuyama Kazuhiro works with React, Next.js, GSAP, Three.js, WebGL, Tailwind CSS, Node.js, Flutter, Shopify Liquid, Python, TypeScript, MongoDB, PostgreSQL, and creative tools like After Effects, Premiere Pro, Figma, and Photoshop."
+            "text": "Matsuyama Kazuhiro works with React, Next.js, GSAP, Three.js, WebGL, Tailwind CSS, Node.js, Flutter, Shopify Liquid, Python, TypeScript, MongoDB, PostgreSQL, Laravel, EC-CUBE, MySQL, Docker, and AWS."
           }
         },
         {
@@ -246,7 +246,7 @@ const jsonLd = {
     },
     {
       "@type": "HowTo",
-      "name": "How to Hire Matsuyama Kazuhiro as a Freelance Developer or Editor",
+      "name": "How to Hire Matsuyama Kazuhiro as a Software Engineer",
       "description": "Steps to hire Matsuyama Kazuhiro for freelance web development",
       "totalTime": "PT5M",
       "step": [
@@ -261,7 +261,7 @@ const jsonLd = {
           "@type": "HowToStep",
           "position": 2,
           "name": "Describe your project",
-          "text": "Fill out the contact form with your project type (website, video, design), rough scope, and timeline.",
+          "text": "Fill out the contact form with your project type (website, e-commerce site, or system development), rough scope, and timeline.",
           "url": `${BASE}/contact`
         },
         {
